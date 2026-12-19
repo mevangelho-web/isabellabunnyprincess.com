@@ -7,7 +7,7 @@
 <meta name="description" content="Isabella Bunny Princess: a little girl raised by rabbits. A big heart. A forest full of secrets.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700&family=Cinzel:wght@600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
   :root {
     --cream: #fff6ea;
@@ -46,6 +46,52 @@
     color: var(--pink-deep);
     margin: 12px 0 18px;
     text-shadow: 3px 3px 0 var(--pink);
+  }
+  h1.titleart {
+    font-family: "Cinzel", Georgia, serif;
+    font-weight: 700;
+    text-shadow: 0 2px 3px rgba(90,58,10,0.45), 0 0 14px rgba(255,214,110,0.35);
+    margin: 6px 0 14px;
+    line-height: 1.1;
+  }
+  h1.titleart .kicker {
+    display: block;
+    font-size: clamp(0.8rem, 3vw, 1.1rem);
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #e9c46a;
+    margin-bottom: 4px;
+  }
+  h1.titleart .script {
+    display: block;
+    font-family: "Great Vibes", "Brush Script MT", cursive;
+    font-weight: 400;
+    font-size: clamp(3.2rem, 13vw, 5.6rem);
+    line-height: 1.05;
+    background: linear-gradient(180deg, #fff1b8 0%, #f2c14e 40%, #c98a1b 70%, #f6d77a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: #e0aa3e;
+    -webkit-text-fill-color: transparent;
+    padding: 0 8px;
+  }
+  h1.titleart .sub {
+    display: block;
+    font-size: clamp(1.3rem, 5vw, 2.1rem);
+    letter-spacing: 0.04em;
+    background: linear-gradient(180deg, #fff1b8 0%, #f2c14e 45%, #c98a1b 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: #e0aa3e;
+    -webkit-text-fill-color: transparent;
+    margin-top: 2px;
+  }
+  h1.titleart .book {
+    display: block;
+    font-size: clamp(0.75rem, 2.6vw, 1rem);
+    letter-spacing: 0.3em;
+    color: #e9c46a;
+    margin-top: 8px;
   }
   .tagline {
     font-size: 1.25rem;
@@ -90,7 +136,8 @@
 <main>
   <div class="deco">🌿 🌸 🐰 🌸 🌿</div>
   <div class="pixelframe">
-    <h1>Isabella Bunny Princess™</h1>
+    <h1 class="titleart"><span class="kicker">The Adventures of</span><span class="script">Isabella</span><span class="sub">Bunny Princess™</span><span class="book">Book One</span></h1>
+    <img src="cover.jpg" alt="The Adventures of Isabella Bunny Princess, Book One, by Michael Evangelho" style="width:100%;max-width:520px;border-radius:12px;display:block;margin:6px auto 18px;">
     <p class="tagline">A little girl raised by rabbits. A big heart. A forest full of secrets.</p>
     <div class="teaser">
       <p>Bella is a red-haired girl who wears knitted bunny-ear warmers. Saved from a wildfire as a baby, she was raised by a rabbit family: her gentle mother Willow, her grumpy but loving father Thistle, and her three brothers, Bramble, Acorn and Pip.</p>
@@ -98,6 +145,7 @@
     <div class="coming">
       <h2>Pixel-art short episodes, stories and more coming soon</h2>
     </div>
+    <img src="hallowmere-map.jpg" alt="A map of Hallowmere and the surrounding lands, the home of Isabella Bunny Princess" style="width:100%;max-width:720px;border-radius:12px;display:block;margin:18px auto;">
     <img src="family.jpg" alt="Isabella with her rabbit family and woodland friends" style="width:100%;max-width:720px;border-radius:12px;display:block;margin:18px auto;">
     <video src="swimming-hole.mp4" playsinline controls preload="metadata" style="width:100%;max-width:720px;border-radius:12px;display:block;margin:18px auto;"></video>
     <div class="contact" style="margin-top:22px;background:var(--cream);border:3px solid var(--pink-deep);border-radius:12px;padding:16px 18px;">
