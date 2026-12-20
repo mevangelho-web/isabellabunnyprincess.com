@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bella’s Acorn Gathering | Isabella Bunny Princess</title>
+<meta name="description" content="A gentle forest game: help Bella gather acorns in a Hallowmere clearing.">
+<link rel="icon" href="cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<div class="page">
+  <div class="card">
+    <div class="ornament" aria-hidden="true">&#10087;</div>
+    <span class="kicker">A little Hallowmere game</span>
+    <h1><span class="script">Bella</span><span class="sub">Acorn Gathering</span></h1>
+    <p class="lead">Walk Bella through the forest clearing and gather the fallen acorns for Willow’s basket. Take your time. There is no hurry, and nothing to lose.</p>
+
+    <div class="hud">
+      <div class="score" id="score" aria-live="polite">Acorns: 0 / 12</div>
+      <button class="btn" type="button" id="restartBtn">Start over</button>
+    </div>
+
+    <div class="stage-wrap">
+      <canvas id="game" width="960" height="640" aria-label="Forest clearing where Bella gathers acorns"></canvas>
+      <div class="overlay" id="startOverlay">
+        <div class="panel">
+          <h2>Ready, Bella?</h2>
+          <p>Twelve acorns are waiting in the grass. Tap or click the clearing to walk, or use the arrows, WASD, or the pad.</p>
+          <button class="btn primary" type="button" id="playBtn">Start gathering</button>
+        </div>
+      </div>
+      <div class="overlay" id="winOverlay" hidden>
+        <div class="panel">
+          <h2>The basket is full</h2>
+          <p id="winText">Willow will be so happy. You gathered every acorn in the clearing.</p>
+          <button class="btn primary" type="button" id="againBtn">Gather again</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="pad" id="pad" aria-label="Move Bella" hidden>
+      <button class="up" type="button" data-dir="up" aria-label="Walk up" tabindex="-1">▲</button>
+      <button class="left" type="button" data-dir="left" aria-label="Walk left" tabindex="-1">◀</button>
+      <button class="right" type="button" data-dir="right" aria-label="Walk right" tabindex="-1">▶</button>
+      <button class="down" type="button" data-dir="down" aria-label="Walk down" tabindex="-1">▼</button>
+    </div>
+
+    <p class="help">Computer: arrow keys, WASD, or click to walk. Phone: tap the clearing or use the pad. Press Start over whenever you like.</p>
+    <p class="back"><a href="index.html">Back to the story</a></p>
+  </div>
+  <footer>© 2026 Michael Evangelho. All rights reserved. Isabella Bunny Princess™ and its characters are original works and trademarks of Michael Evangelho.</footer>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
