@@ -248,6 +248,17 @@
     .ornament::before, .ornament::after { width: 44px; }
     section { margin-top: 36px; }
   }
+
+  .visits {
+    margin: 22px 0 0;
+    text-align: center;
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #8a6a2a;
+  }
+  .visits .num { color: #a87a22; font-weight: 700; letter-spacing: 0.08em; }
 </style>
 </head>
 <body>
@@ -297,7 +308,20 @@
 
     <p class="follow">Follow along on <a href="https://x.com/HallowmerePO">X @HallowmerePO</a></p>
   </div>
+  <p class="visits" id="visits" hidden>Visitors: <span class="num" id="visitCount"></span></p>
   <footer>© 2026 Michael Evangelho. All rights reserved. Isabella Bunny Princess™ and its characters are original works and trademarks of Michael Evangelho.</footer>
 </div>
+<script data-goatcounter="https://isabellabunnyprincess.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+  fetch("https://isabellabunnyprincess.goatcounter.com/counter/TOTAL.json")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (d && d.count !== undefined) {
+        document.getElementById("visitCount").textContent = d.count;
+        document.getElementById("visits").hidden = false;
+      }
+    })
+    .catch(function () {});
+</script>
 </body>
 </html>
